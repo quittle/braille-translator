@@ -34,7 +34,7 @@
     "sass": "^1.107.0",
     "ts-jest": "^29.4.15",
     "typescript": "^6.0.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vite-plugin-svgr": "^5.2.0"
   },
   "dependencies": {
